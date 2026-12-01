@@ -6,14 +6,14 @@
 
 Summary:	Blu-Ray Disc playback library for media players
 Name:		libbluray
-Version:	1.5.0
+Version:	1.5.2
 Release:	1
 License:	LGPLv2+
 Group:		System/Libraries
 Url:		https://www.videolan.org/developers/libbluray.html
 # git://git.videolan.org/libbluray.git
 # git archive --prefix=libbluray-$(date +%Y%m%d)/ --format=tar HEAD | xz > libbluray-$(date +%Y%m%d).tar.xz
-Source0:	http://ftp.videolan.org/pub/videolan/libbluray/%{version}/%{name}-%{version}.tar.xz
+Source0:	https://code.videolan.org/videolan/libbluray/-/archive/%{version}/%{name}-%{version}.tar.bz2
 # From OpenJDK source tarball, src/java.desktop/share/classes/sun/awt/ConstrainableGraphics.java
 Source1:	ConstrainableGraphics.java
 # use our default java home if $JAVA_HOME not set at runtime
